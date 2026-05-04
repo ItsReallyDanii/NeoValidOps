@@ -1,0 +1,291 @@
+extends layouts/_layout
+
+block content
+  - var title = 'Neo ValidOps | AI Reliability Infrastructure for Technical Teams'
+  - var description = 'Neo ValidOps turns AI-generated code, reports, simulations, and research notes into evidence-backed claims, validation records, and audit-ready project status.'
+  - var activePage = 'home'
+
+  //- HERO
+  section.hero
+    .center
+      .eyebrow AI Reliability Infrastructure
+      h1.hero__headline
+        | Make AI-generated technical work&nbsp;
+        span verifiable.
+      p.hero__subheadline Neo ValidOps helps technical teams convert AI-generated code, reports, simulations, and research notes into evidence-backed claims, validation records, and audit-ready project status.
+      .hero__ctabar
+        a.btn.btn_cyan(href="demo.html" id="hero-view-demo") View Demo
+        a.btn.btn_outline(href="contact.html" id="hero-request-access") Request Access
+      .hero__badges
+        span.hero-badge Claim extraction
+        span.hero-badge Evidence linking
+        span.hero-badge Artifact tracking
+        span.hero-badge Validation tiers
+        span.hero-badge Audit export
+      p.hero__microcopy AI can generate technical output quickly. Neo ValidOps helps teams track what is actually supported.
+
+      //- Dashboard mockup
+      .hero__dashboard
+        .dashboard-mock
+          .dashboard-mock__header
+            .dot.dot--red
+            .dot.dot--yellow
+            .dot.dot--green
+            span.mock-title neo-validops / project-review / claim-registry
+          .dashboard-mock__body
+            .dashboard-mock__row-header
+              .col-label Claim
+              .col-label Evidence
+              .col-label Status
+              .col-label Risk
+            .dashboard-mock__row
+              .claim-text Simulation artifacts were generated successfully.
+              .evidence-text manifest.json, summary.json
+              span.badge.badge--validated Validated
+              .risk-text Low
+            .dashboard-mock__row
+              .claim-text The new geometry improves thermal performance.
+              .evidence-text Missing comparative benchmark
+              span.badge.badge--unsupported Unsupported
+              .risk-text High
+            .dashboard-mock__row
+              .claim-text Descriptor separation was observed across test runs.
+              .evidence-text metrics.csv, run log
+              span.badge.badge--ambiguous Ambiguous
+              .risk-text Medium
+            .dashboard-mock__row
+              .claim-text Physical validation is complete.
+              .evidence-text No bench-test artifact
+              span.badge.badge--blocked Blocked
+              .risk-text High
+
+  //- PROBLEM
+  section.section.section--alt
+    .center
+      .eyebrow The Problem
+      h2.section-title AI has made technical output faster than technical verification.
+      p.section-body Teams now use AI agents to generate code, reports, simulations, design notes, and research summaries. The problem is not generation speed. The problem is knowing what is actually supported by evidence.
+      .problem-grid
+        .problem-card
+          .problem-card__icon ⚡
+          h4.problem-card__title Claims drift
+          p.problem-card__body AI-generated reports often mix measured results, assumptions, and speculation.
+        .problem-card
+          .problem-card__icon 📂
+          h4.problem-card__title Evidence gets scattered
+          p.problem-card__body Repo files, logs, metrics, screenshots, commits, and notes live in different places.
+        .problem-card
+          .problem-card__icon ❓
+          h4.problem-card__title Status becomes unclear
+          p.problem-card__body Teams lose track of what is validated, ambiguous, blocked, or unsupported.
+        .problem-card
+          .problem-card__icon 🔍
+          h4.problem-card__title Reviewers need proof
+          p.problem-card__body Investors, partners, technical reviewers, and customers need evidence-backed status.
+
+  //- SOLUTION WORKFLOW
+  section.section
+    .center
+      .eyebrow How It Works
+      h2.section-title A validation layer for AI-assisted technical workflows.
+      p.section-body Neo ValidOps reads technical artifacts, extracts claims, links supporting evidence, assigns validation status, and produces a clean audit trail.
+      
+      .workflow
+        .workflow__steps
+          .workflow__step
+            .workflow__number 1
+            .workflow__content
+              h4.workflow__title Ingest project artifacts
+              p.workflow__body Connect project materials such as READMEs, PDFs, Markdown notes, CSV metrics, JSON manifests, simulation logs, and AI-agent reports.
+              ul.workflow__items
+                li GitHub repos
+                li PDF reports
+                li JSON/CSV metrics
+                li Simulation logs
+                li Agent summaries
+          .workflow__step
+            .workflow__number 2
+            .workflow__content
+              h4.workflow__title Extract claims
+              p.workflow__body Identify technical claims, assumptions, performance statements, validation language, and unsupported conclusions.
+              ul.workflow__items
+                li "Implementation is complete."
+                li "Model passed all tests."
+                li "Performance improved."
+          .workflow__step
+            .workflow__number 3
+            .workflow__content
+              h4.workflow__title Match evidence
+              p.workflow__body Link each claim to source files, metrics, commits, logs, manifests, screenshots, or reviewer notes.
+              ul.workflow__items
+                li Source files
+                li Benchmark outputs
+                li Test logs
+                li Run manifests
+          .workflow__step
+            .workflow__number 4
+            .workflow__content
+              h4.workflow__title Assign validation status
+              p.workflow__body Claims are classified by evidence strength.
+              .row-sm
+                span.badge.badge--validated Validated
+                span.badge.badge--ambiguous Ambiguous
+                span.badge.badge--unsupported Unsupported
+                span.badge.badge--blocked Blocked
+          .workflow__step
+            .workflow__number 5
+            .workflow__content
+              h4.workflow__title Generate audit outputs
+              p.workflow__body Produce a structured report with claim table, evidence map, artifact ledger, risk notes, and exportable audit packet.
+              ul.workflow__items
+                li CLAIMS.md
+                li EVIDENCE_MAP.json
+                li ARTIFACT_MANIFEST.json
+                li RISK_NOTES.md
+                li VALIDATION_SUMMARY.md
+
+  //- STATUS SYSTEM
+  section.section.section--alt
+    .center
+      .eyebrow Status System
+      h2.section-title Clear status labels for technical review.
+      p.section-body Neo ValidOps does not treat every generated statement as equally true. Claims are organized by evidence strength.
+      .status-grid
+        .status-card.status-card--validated
+          span.badge.badge--validated Validated
+          h4.status-card__name Validated
+          p.status-card__desc Supported by linked evidence and defined criteria.
+        .status-card.status-card--ambiguous
+          span.badge.badge--ambiguous Ambiguous
+          h4.status-card__name Ambiguous
+          p.status-card__desc Some evidence exists, but claim strength is limited or context-dependent.
+        .status-card.status-card--unsupported
+          span.badge.badge--unsupported Unsupported
+          h4.status-card__name Unsupported
+          p.status-card__desc The claim lacks sufficient evidence in the available project materials.
+        .status-card.status-card--blocked
+          span.badge.badge--blocked Blocked
+          h4.status-card__name Blocked
+          p.status-card__desc Required artifacts, metrics, controls, or dependencies are missing.
+
+  //- MODULES
+  section.section
+    .center
+      .eyebrow Product Modules
+      h2.section-title Built around technical evidence, not generic summaries.
+      .features__grid
+        .features__card
+          .features__icon 📋
+          h4.features__title Claim Registry
+          p.features__body Extracts and tracks technical claims from reports, READMEs, experiment notes, and agent outputs.
+        .features__card
+          .features__icon 🗺️
+          h4.features__title Evidence Graph
+          p.features__body Links claims to source files, logs, metrics, commits, screenshots, manifests, and run artifacts.
+        .features__card
+          .features__icon ✅
+          h4.features__title Validation Tiers
+          p.features__body Classifies outputs as Validated, Ambiguous, Unsupported, or Blocked.
+        .features__card
+          .features__icon 📦
+          h4.features__title Artifact Ledger
+          p.features__body Tracks files, hashes, versions, provenance, and run metadata.
+        .features__card
+          .features__icon ⚠️
+          h4.features__title Risk Notes
+          p.features__body Flags overclaims, missing controls, stale metrics, unsupported conclusions, and unclear assumptions.
+        .features__card
+          .features__icon 📤
+          h4.features__title Audit Export
+          p.features__body Generates reviewer-ready summaries for technical due diligence, startup programs, grant applications, or internal review.
+
+  //- DEMO PREVIEW
+  section.section.section--alt
+    .center
+      .eyebrow Demo Preview
+      h2.section-title From messy AI output to structured evidence.
+      .split-layout
+        .demo-section__panel
+          .demo-section__panel-header
+            h5.demo-section__panel-title Raw technical claim
+          .demo-section__panel-body
+            p.demo-section__raw-text "The latest run validates the topology-aware design critic and shows improved thermal-flow behavior."
+        .demo-section__panel
+          .demo-section__panel-header
+            h5.demo-section__panel-title Neo ValidOps review
+          .demo-section__panel-body
+            .ev-table-wrap
+              table.ev-table
+                tbody
+                  tr
+                    th Field
+                    th Result
+                  tr
+                    td Claim type
+                    td Performance / validation claim
+                  tr
+                    td Evidence found
+                    td Descriptor logs, manifest, summary file
+                  tr
+                    td Missing evidence
+                    td Comparative benchmark, physical validation
+                  tr
+                    td Status
+                    td: span.badge.badge--ambiguous Ambiguous
+                  tr
+                    td Suggested wording
+                    td Descriptor extraction completed under the current software protocol; performance improvement is not yet proven.
+      .row-md(style="margin-top:32px;")
+        a.btn.btn_cyan(href="demo.html") View Full Demo
+
+  //- ARCHITECTURE PREVIEW
+  section.section
+    .center
+      .eyebrow Architecture
+      h2.section-title Designed for evidence-backed technical workflows.
+      p.section-body Sources → Processing → Storage → Outputs
+      .arch-flow
+        .arch-flow__step
+          .arch-flow__num 01
+          h4.arch-flow__title Sources
+          p.arch-flow__body GitHub repos, PDFs, Markdown files, JSON/CSV logs, simulation outputs, and agent reports.
+        .arch-flow__step
+          .arch-flow__num 02
+          h4.arch-flow__title Processing
+          p.arch-flow__body Parsing, claim extraction, evidence matching, schema validation, risk classification, and human review.
+        .arch-flow__step
+          .arch-flow__num 03
+          h4.arch-flow__title Storage
+          p.arch-flow__body Artifact registry, evidence graph, validation ledger, and export history.
+        .arch-flow__step
+          .arch-flow__num 04
+          h4.arch-flow__title Outputs
+          p.arch-flow__body Audit report, claim table, evidence map, status dashboard, and reviewer packet.
+
+  //- FOUNDER
+  section.section.section--alt
+    .center
+      .eyebrow Company
+      h2.section-title Built by a technical operator focused on AI reliability.
+      p.section-body Neo ValidOps is developed by Neo Technology Solutions LLC, a Texas-based technology company founded in 2022.
+      .founder-card
+        .founder-card__avatar DS
+        div
+          h3.founder-card__name Daniel Sleiman
+          p.founder-card__title-text Founder &amp; CEO, Neo Technology Solutions LLC
+          p.founder-card__bio Daniel Sleiman is the founder and CEO of Neo Technology Solutions LLC. His background spans cloud support, IT administration, technical project work, automation, and AI-assisted engineering workflows. His work focuses on making technical systems easier to inspect, validate, and communicate.
+          .founder-card__tags
+            span.badge.badge--validated Cloud support
+            span.badge.badge--validated IT administration
+            span.badge.badge--validated Technical project specialist
+            span.badge.badge--validated AI-assisted workflows
+
+  //- FINAL CTA
+  section.cta-section
+    .center
+      span.cta-section__eyebrow Get Early Access
+      h2.cta-section__headline Bring evidence discipline to AI-assisted technical work.
+      p.cta-section__body Neo ValidOps is currently in early development. We are building with technical founders, researchers, and engineering teams who need clearer validation status across AI-generated work.
+      .cta-section__btns
+        a.btn.btn_cyan(href="contact.html" id="cta-request-access") Request Access
+        a.btn.btn_outline(href="demo.html" id="cta-view-demo") View Demo

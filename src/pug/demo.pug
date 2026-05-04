@@ -1,0 +1,230 @@
+extends layouts/_layout
+
+block content
+  - var title = 'Demo | Neo ValidOps'
+  - var description = 'Explore example Neo ValidOps outputs including claim tables, evidence maps, validation statuses, risk notes, and audit export packets.'
+  - var activePage = 'demo'
+
+  //- HERO
+  section.page-hero
+    .center
+      .eyebrow Demo
+      h1.section-title From AI-generated claims to evidence-backed status.
+      p.section-body These examples show how Neo ValidOps can convert messy AI-generated technical language into structured claims, linked evidence, validation status, and reviewer-safe wording.
+      p.disclaimer Demo content is illustrative and represents the intended product workflow.
+
+  //- DEMO 1
+  section.section.section--alt
+    .center
+      .eyebrow Demo 01
+      h2.section-title Claim audit
+      .demo-section__panel
+        .demo-section__panel-header
+          h5.demo-section__panel-title Before: Raw technical claim
+        .demo-section__panel-body
+          p.demo-section__raw-text "The latest run validates the topology-aware design critic and shows improved thermal-flow behavior."
+      .demo-section__panel
+        .demo-section__panel-header
+          h5.demo-section__panel-title After: Neo ValidOps output
+        .demo-section__panel-body
+          .ev-table-wrap
+            table.ev-table
+              tbody
+                tr
+                  th Field
+                  th Result
+                tr
+                  td Claim type
+                  td Performance / validation claim
+                tr
+                  td Evidence found
+                  td Descriptor logs, manifest, summary file
+                tr
+                  td Missing evidence
+                  td Comparative benchmark, physical validation
+                tr
+                  td Status
+                  td: span.badge.badge--ambiguous Ambiguous
+                tr
+                  td Risk level
+                  td Medium
+                tr
+                  td Issue
+                  td The word "validates" overstates what the available artifacts support.
+                tr
+                  td Suggested wording
+                  td Descriptor extraction completed under the current software protocol; performance improvement is not yet proven.
+
+  //- DEMO 2
+  section.section
+    .center
+      .eyebrow Demo 02
+      h2.section-title AI coding agent review
+      .demo-section__panel
+        .demo-section__panel-header
+          h5.demo-section__panel-title Before: Agent output
+        .demo-section__panel-body
+          p.demo-section__raw-text "The agent completed the authentication feature and the implementation is production-ready."
+      .demo-section__panel
+        .demo-section__panel-header
+          h5.demo-section__panel-title After: Claim-by-claim breakdown
+        .demo-section__panel-body
+          .ev-table-wrap
+            table.ev-table
+              thead
+                tr
+                  th Claim
+                  th Evidence
+                  th Status
+                  th Note
+              tbody
+                tr
+                  td Authentication files were added.
+                  td Source files present
+                  td: span.badge.badge--validated Validated
+                  td Implementation artifacts exist.
+                tr
+                  td Unit tests were added.
+                  td Test files present
+                  td: span.badge.badge--validated Validated
+                  td Test coverage needs review.
+                tr
+                  td Feature is production-ready.
+                  td No security / integration / deployment review
+                  td: span.badge.badge--unsupported Unsupported
+                  td Production-readiness requires additional evidence.
+                tr
+                  td Documentation was updated.
+                  td README updated
+                  td: span.badge.badge--validated Validated
+                  td Documentation exists but should be reviewed.
+          .panel(style="margin-top:20px;")
+            h5(style="color:#EFF3F8;margin-bottom:10px;") Suggested safer summary:
+            p(style="font-size:14px;color:#8FA3BD;line-height:1.7;font-style:italic;") Authentication implementation and related documentation were added. Unit tests are present. Production readiness is not established without security, integration, and deployment review.
+
+  //- DEMO 3
+  section.section.section--alt
+    .center
+      .eyebrow Demo 03
+      h2.section-title Simulation project status
+      p(style="font-size:14px;color:#8FA3BD;margin-bottom:32px;") Project: Topology-Aware Design Critic
+      .grid-2
+        .panel
+          .stack-sm
+            .status-card.status-card--validated
+              span.badge.badge--validated Validated
+              ul(style="list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:8px;")
+                li(style="font-size:13px;color:#8FA3BD;") ✓ Artifact ingestion completed
+                li(style="font-size:13px;color:#8FA3BD;") ✓ Descriptor extraction produced expected output files
+                li(style="font-size:13px;color:#8FA3BD;") ✓ Manifest and summary files were generated
+            .status-card.status-card--ambiguous
+              span.badge.badge--ambiguous Ambiguous
+              ul(style="list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:8px;")
+                li(style="font-size:13px;color:#8FA3BD;") ~ Relationship between descriptors and physical performance
+                li(style="font-size:13px;color:#8FA3BD;") ~ Generalization across geometry families
+                li(style="font-size:13px;color:#8FA3BD;") ~ Stability under broader parameter sweeps
+        .panel
+          .stack-sm
+            .status-card.status-card--unsupported
+              span.badge.badge--unsupported Unsupported
+              ul(style="list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:8px;")
+                li(style="font-size:13px;color:#8FA3BD;") ✗ Claim of thermal improvement
+                li(style="font-size:13px;color:#8FA3BD;") ✗ Claim of physical validation
+                li(style="font-size:13px;color:#8FA3BD;") ✗ Claim of production-ready design ranking
+            .status-card.status-card--blocked
+              span.badge.badge--blocked Blocked
+              ul(style="list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:8px;")
+                li(style="font-size:13px;color:#8FA3BD;") ⊘ No physical bench-test data
+                li(style="font-size:13px;color:#8FA3BD;") ⊘ No multi-condition benchmark set
+                li(style="font-size:13px;color:#8FA3BD;") ⊘ No independent validation dataset
+
+  //- DEMO 4
+  section.section
+    .center
+      .eyebrow Demo 04
+      h2.section-title Evidence map
+      .ev-table-wrap
+        table.ev-table
+          thead
+            tr
+              th Claim
+              th Linked Evidence
+              th Evidence Strength
+          tbody
+            tr
+              td Pipeline generated valid output files.
+              td: span.filepath manifest.json, output folder listing
+              td Strong
+            tr
+              td Descriptor values are reproducible.
+              td: span.filepath repeated run metrics
+              td Moderate
+            tr
+              td Design improves cooling.
+              td No comparative thermal benchmark
+              td Weak / missing
+            tr
+              td Bench validation is complete.
+              td No bench artifacts
+              td Missing
+
+  //- DEMO 5
+  section.section.section--alt
+    .center
+      .eyebrow Demo 05
+      h2.section-title Risk notes panel
+      .risk-panel
+        .risk-panel__header ⚠ Risk Notes
+        .risk-panel__items
+          .risk-panel__item "Validated" is being used for software protocol completion, not physical performance.
+          .risk-panel__item Performance language requires comparative benchmarks.
+          .risk-panel__item Physical validation should not be claimed without bench-test artifacts.
+          .risk-panel__item Current evidence supports artifact generation and descriptor extraction only.
+          .risk-panel__item Safer public language should qualify the validation scope.
+
+  //- DEMO 6
+  section.section
+    .center
+      .eyebrow Demo 06
+      h2.section-title Audit export packet
+      .split-layout
+        .audit-export
+          .audit-export__header
+            span 📁 audit-export/
+          .audit-export__tree
+            .audit-export__folder audit-export/
+            .audit-export__file CLAIMS.md
+            .audit-export__file EVIDENCE_MAP.json
+            .audit-export__file ARTIFACT_MANIFEST.json
+            .audit-export__file RISK_NOTES.md
+            .audit-export__file VALIDATION_SUMMARY.md
+            .audit-export__file REVIEWER_SAFE_SUMMARY.md
+        .panel
+          h5(style="color:#EFF3F8;margin-bottom:4px;") Project
+          p(style="font-size:13px;color:#8FA3BD;margin-bottom:16px;") AI-assisted technical workflow review
+          h5(style="color:#EFF3F8;margin-bottom:4px;") Current status
+          p(style="font-size:13px;color:#F59E0B;margin-bottom:16px;") Partially supported
+          .stack-sm
+            div
+              span.badge.badge--validated Validated
+              p(style="font-size:12px;color:#8FA3BD;margin-top:6px;") Implementation artifacts and run outputs exist.
+            div
+              span.badge.badge--ambiguous Ambiguous
+              p(style="font-size:12px;color:#8FA3BD;margin-top:6px;") Performance conclusions require stronger evidence.
+            div
+              span.badge.badge--unsupported Unsupported
+              p(style="font-size:12px;color:#8FA3BD;margin-top:6px;") Production or physical validation claims.
+          .panel(style="margin-top:16px;background:#101927;")
+            h5(style="color:#EFF3F8;margin-bottom:8px;font-size:13px;") Recommended reviewer language:
+            p(style="font-size:12px;color:#8FA3BD;font-style:italic;line-height:1.7;") The project has produced structured technical artifacts and early validation records. Performance and real-world validation claims remain under review.
+
+  //- CTA
+  section.cta-section
+    .center
+      h2.cta-section__headline Review the evidence before repeating the claim.
+      p.cta-section__body Neo ValidOps helps technical teams turn AI-assisted work into structured, reviewable evidence records.
+      .cta-section__btns
+        a.btn.btn_cyan(href="contact.html") Request Access
+        a.btn.btn_outline(href="product.html") How It Works
+
+      p.disclaimer(style="text-align:center;margin-top:32px;") Demo examples are illustrative. Neo ValidOps supports technical review and evidence organization. It does not replace professional engineering, scientific, legal, regulatory, medical, or security review.

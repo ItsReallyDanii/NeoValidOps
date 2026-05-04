@@ -1,0 +1,330 @@
+
+<!-- ─────────────────────────────────────────────-->
+<!-- Neo ValidOps — Pug Mixins-->
+<!-- ─────────────────────────────────────────────--><!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Neo ValidOps | AI Reliability Infrastructure</title>
+    <meta name="description" content="Neo ValidOps turns AI-generated technical work into evidence-backed claims, validation records, and audit-ready project status.">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080D14">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/app.min.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__center center"><a class="header__logo" href="index.html">
+          <div class="header__logo-mark">NV</div>
+          <div class="header__logo-text">Neo <span class="product-name">ValidOps</span></div></a>
+        <nav class="header__nav"><a class="header__link" href="product.html">Product</a><a class="header__link" href="use-cases.html">Use Cases</a><a class="header__link" href="technology.html">Technology</a><a class="header__link" href="demo.html">Demo</a><a class="header__link" href="company.html">Company</a><a class="header__link" href="contact.html">Contact</a></nav>
+        <div class="header__btns"><a class="btn btn_transparent" href="demo.html">View Demo</a><a class="btn btn_cyan" href="contact.html">Request Access</a></div>
+        <button class="header__burger" id="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+      <div class="header__mobile-nav" id="mobile-nav"><a href="product.html">Product</a><a href="use-cases.html">Use Cases</a><a href="technology.html">Technology</a><a href="demo.html">Demo</a><a href="company.html">Company</a><a href="contact.html">Contact</a><a class="btn btn_cyan" href="contact.html" style="margin-top:12px;display:inline-flex;">Request Access</a></div>
+    </header>
+    <div class="main-content">
+      <section class="page-hero">
+        <div class="center">
+          <div class="eyebrow">Product</div>
+          <h1 class="section-title">Turn generated technical output into structured evidence records.</h1>
+          <p class="section-body">Neo ValidOps helps teams review AI-generated code, reports, simulations, and research notes by extracting claims, linking evidence, assigning validation status, and producing audit-ready project records.</p>
+          <div class="row-md"><a class="btn btn_cyan" href="demo.html">View Demo</a><a class="btn btn_outline" href="contact.html">Request Access</a></div>
+          <p class="hero__microcopy" style="margin-top:16px;">Neo ValidOps does not replace expert review. It organizes the evidence needed for expert review.</p>
+        </div>
+      </section>
+      <section class="section section--alt">
+        <div class="center">
+          <div class="eyebrow">How Neo ValidOps Works</div>
+          <h2 class="section-title">Step-by-step validation workflow.</h2>
+          <div class="workflow">
+            <div class="workflow__steps">
+              <div class="workflow__step">
+                <div class="workflow__number">1</div>
+                <div class="workflow__content">
+                  <h4 class="workflow__title">Ingest project artifacts</h4>
+                  <p class="workflow__body">Users provide project materials such as:</p>
+                  <ul class="workflow__items">
+                    <li>GitHub repository exports</li>
+                    <li>Markdown documentation</li>
+                    <li>PDFs and technical reports</li>
+                    <li>CSV and JSON metrics</li>
+                    <li>Simulation logs</li>
+                    <li>Agent-generated implementation reports</li>
+                    <li>Test outputs</li>
+                    <li>Screenshots or exported run summaries</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="workflow__step">
+                <div class="workflow__number">2</div>
+                <div class="workflow__content">
+                  <h4 class="workflow__title">Extract claims</h4>
+                  <p class="workflow__body">The system identifies technical statements that require verification.</p>
+                  <ul class="workflow__items">
+                    <li>"The implementation is complete."</li>
+                    <li>"The model passed all tests."</li>
+                    <li>"The new design improves performance."</li>
+                    <li>"The simulation validates the geometry."</li>
+                    <li>"The pipeline is production-ready."</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="workflow__step">
+                <div class="workflow__number">3</div>
+                <div class="workflow__content">
+                  <h4 class="workflow__title">Match evidence</h4>
+                  <p class="workflow__body">Each claim is connected to available support.</p>
+                  <ul class="workflow__items">
+                    <li>Source files &amp; commits</li>
+                    <li>Benchmark outputs</li>
+                    <li>Test logs</li>
+                    <li>Metrics tables</li>
+                    <li>Run manifests</li>
+                    <li>Reviewer comments</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="workflow__step">
+                <div class="workflow__number">4</div>
+                <div class="workflow__content">
+                  <h4 class="workflow__title">Assign validation status</h4>
+                  <p class="workflow__body">Claims are labeled by evidence strength.</p>
+                  <div class="row-sm"><span class="badge badge--validated">Validated</span><span class="badge badge--ambiguous">Ambiguous</span><span class="badge badge--unsupported">Unsupported</span><span class="badge badge--blocked">Blocked</span></div>
+                </div>
+              </div>
+              <div class="workflow__step">
+                <div class="workflow__number">5</div>
+                <div class="workflow__content">
+                  <h4 class="workflow__title">Generate audit outputs</h4>
+                  <p class="workflow__body">The system creates:</p>
+                  <ul class="workflow__items">
+                    <li>Claim table</li>
+                    <li>Evidence map</li>
+                    <li>Artifact ledger</li>
+                    <li>Risk notes</li>
+                    <li>Validation summary</li>
+                    <li>Exportable audit packet</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="center">
+          <div class="eyebrow">Input Sources</div>
+          <h2 class="section-title">Built for real technical artifacts.</h2>
+          <div class="features__grid">
+            <div class="features__card">
+              <div class="features__icon">💻</div>
+              <h4 class="features__title">Repositories</h4>
+              <p class="features__body">READMEs, implementation notes, tests, commits, issue summaries, and generated reports.</p>
+            </div>
+            <div class="features__card">
+              <div class="features__icon">📊</div>
+              <h4 class="features__title">Structured metrics</h4>
+              <p class="features__body">CSV, JSON, manifests, benchmark summaries, and evaluation outputs.</p>
+            </div>
+            <div class="features__card">
+              <div class="features__icon">🔬</div>
+              <h4 class="features__title">Simulation artifacts</h4>
+              <p class="features__body">Run folders, logs, generated summaries, field outputs, metadata, and experiment records.</p>
+            </div>
+            <div class="features__card">
+              <div class="features__icon">📄</div>
+              <h4 class="features__title">Documentation</h4>
+              <p class="features__body">Markdown, PDFs, design notes, technical memos, and project status reports.</p>
+            </div>
+            <div class="features__card">
+              <div class="features__icon">🤖</div>
+              <h4 class="features__title">Agent outputs</h4>
+              <p class="features__body">Coding-agent summaries, implementation plans, audit reports, and generated claim language.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section section--alt">
+        <div class="center">
+          <div class="eyebrow">Outputs</div>
+          <h2 class="section-title">Outputs reviewers can inspect.</h2>
+          <p class="section-body">Each processed project produces structured, inspectable output objects.</p>
+          <div class="stack-md">
+            <div class="card">
+              <h4 class="features__title">Claim Registry</h4>
+              <p class="features__body">A structured list of claims extracted from the project.</p>
+              <div class="row-sm" style="margin-top:12px;"><span class="badge badge--validated">Claim text</span><span class="badge badge--validated">Claim type</span><span class="badge badge--validated">Source location</span><span class="badge badge--validated">Linked evidence</span><span class="badge badge--validated">Validation status</span><span class="badge badge--ambiguous">Risk level</span></div>
+            </div>
+            <div class="card">
+              <h4 class="features__title">Evidence Graph</h4>
+              <p class="features__body">A map between claims and supporting materials.</p>
+              <div class="row-sm" style="margin-top:12px;"><span class="badge badge--validated">Evidence type</span><span class="badge badge--validated">File path or source</span><span class="badge badge--validated">Artifact timestamp</span><span class="badge badge--validated">Relation to claim</span><span class="badge badge--ambiguous">Strength of support</span><span class="badge badge--blocked">Missing context</span></div>
+            </div>
+            <div class="card">
+              <h4 class="features__title">Artifact Ledger</h4>
+              <p class="features__body">A record of files and outputs used in review.</p>
+              <div class="row-sm" style="margin-top:12px;"><span class="badge badge--validated">Artifact name</span><span class="badge badge--validated">File type</span><span class="badge badge--validated">Source path</span><span class="badge badge--validated">Version or hash</span><span class="badge badge--validated">Provenance</span><span class="badge badge--ambiguous">Review state</span></div>
+            </div>
+            <div class="card">
+              <h4 class="features__title">Risk Notes</h4>
+              <p class="features__body">Flags for claims that should not be repeated without qualification.</p>
+              <div class="row-sm" style="margin-top:12px;"><span class="badge badge--unsupported">Unsupported performance claim</span><span class="badge badge--unsupported">Missing comparative benchmark</span><span class="badge badge--ambiguous">Stale metric</span><span class="badge badge--blocked">Missing physical validation</span><span class="badge badge--ambiguous">Insufficient sample size</span></div>
+            </div>
+            <div class="card">
+              <h4 class="features__title">Audit Export</h4>
+              <p class="features__body">A reviewer-ready package containing status summaries and linked evidence.</p>
+              <div class="audit-export" style="margin-top:16px;">
+                <div class="audit-export__header"><span>📁 audit-export/</span></div>
+                <div class="audit-export__tree">
+                  <div class="audit-export__folder">audit-export/</div>
+                  <div class="audit-export__file">CLAIMS.md</div>
+                  <div class="audit-export__file">EVIDENCE_MAP.json</div>
+                  <div class="audit-export__file">ARTIFACT_MANIFEST.json</div>
+                  <div class="audit-export__file">RISK_NOTES.md</div>
+                  <div class="audit-export__file">VALIDATION_SUMMARY.md</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="center">
+          <div class="eyebrow">Validation Model</div>
+          <h2 class="section-title">Validation status with clear meaning.</h2>
+          <div class="ev-table-wrap">
+            <table class="ev-table">
+              <thead>
+                <tr>
+                  <th>Status</th>
+                  <th>Meaning</th>
+                  <th>Example</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="badge badge--validated">Validated</span></td>
+                  <td>Supported by linked evidence and defined criteria</td>
+                  <td>"Artifact ingestion completed and manifest exists."</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge--ambiguous">Ambiguous</span></td>
+                  <td>Evidence exists but does not fully support the stronger claim</td>
+                  <td>"Descriptor separation observed, but sample size is small."</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge--unsupported">Unsupported</span></td>
+                  <td>No sufficient evidence was found</td>
+                  <td>"Performance improved" with no benchmark comparison.</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge--blocked">Blocked</span></td>
+                  <td>Review cannot proceed because required evidence is missing</td>
+                  <td>"Physical validation complete" with no bench-test record.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section class="section section--alt">
+        <div class="center">
+          <div class="eyebrow">Human Review</div>
+          <h2 class="section-title">Human-in-the-loop by design.</h2>
+          <p class="section-body">Neo ValidOps supports review workflows. It does not claim to determine universal truth automatically. A human reviewer can approve, revise, reject, or qualify the system's classifications.</p>
+          <div class="features__grid">
+            <div class="features__card">
+              <h4 class="features__title">Accept classification</h4>
+              <p class="features__body">Confirm the assigned status based on available evidence.</p>
+            </div>
+            <div class="features__card">
+              <h4 class="features__title">Downgrade claim strength</h4>
+              <p class="features__body">Reduce a claim from Validated to Ambiguous when evidence is partial.</p>
+            </div>
+            <div class="features__card">
+              <h4 class="features__title">Add missing evidence</h4>
+              <p class="features__body">Attach additional files, notes, or reviewer links to strengthen a claim.</p>
+            </div>
+            <div class="features__card">
+              <h4 class="features__title">Rewrite overclaiming language</h4>
+              <p class="features__body">Export reviewer-safe wording that accurately describes evidence strength.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="center">
+          <div class="eyebrow">Product Principles</div>
+          <h2 class="section-title">Product principles</h2>
+          <div class="features__grid">
+            <div class="features__card">
+              <h4 class="features__title">Evidence before confidence</h4>
+              <p class="features__body">No claim should be promoted without linked support.</p>
+            </div>
+            <div class="features__card">
+              <h4 class="features__title">Claim strength matters</h4>
+              <p class="features__body">A completed software step is not the same as scientific or engineering validation.</p>
+            </div>
+            <div class="features__card">
+              <h4 class="features__title">Ambiguity is useful</h4>
+              <p class="features__body">Ambiguous status is a valid outcome when evidence is incomplete.</p>
+            </div>
+            <div class="features__card">
+              <h4 class="features__title">Provenance should be visible</h4>
+              <p class="features__body">Artifacts, versions, logs, and source files should remain traceable.</p>
+            </div>
+            <div class="features__card">
+              <h4 class="features__title">Review should be exportable</h4>
+              <p class="features__body">Teams should be able to produce clear status packets for partners, investors, reviewers, and internal decisions.</p>
+            </div>
+          </div>
+          <p class="disclaimer">Neo ValidOps supports technical review and evidence organization. It does not replace professional engineering, scientific, legal, regulatory, medical, or security review. Validation status reflects available project evidence and configured criteria, not universal proof.</p>
+        </div>
+      </section>
+    </div>
+    <footer class="footer">
+      <div class="center">
+        <div class="footer__grid">
+          <div class="footer__brand"><a class="footer__logo" href="index.html">
+              <div class="logo-mark">NV</div>
+              <div class="logo-text">Neo ValidOps</div></a>
+            <p class="footer__tagline">AI reliability infrastructure for evidence-backed technical workflows.</p>
+          </div>
+          <div class="footer__col">
+            <p class="footer__col-title">Product</p>
+            <ul class="footer__col-links">
+              <li><a href="product.html">Product</a></li>
+              <li><a href="use-cases.html">Use Cases</a></li>
+              <li><a href="technology.html">Technology</a></li>
+              <li><a href="demo.html">Demo</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <p class="footer__col-title">Company</p>
+            <ul class="footer__col-links">
+              <li><a href="company.html">Company</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <p class="footer__col-title">Legal</p>
+            <ul class="footer__col-links">
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="terms.html">Terms of Use</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p class="footer__legal">© 2026 Neo Technology Solutions LLC. Neo ValidOps is a product of Neo Technology Solutions LLC.</p>
+          <div class="footer__legal-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+        </div>
+        <p class="footer__disclaimer">Neo ValidOps supports technical review and evidence organization. It does not replace professional engineering, scientific, legal, regulatory, medical, or security review. Validation status reflects available project evidence and configured criteria, not universal proof.</p>
+      </div>
+    </footer>
+    <script src="js/app.min.js"></script>
+  </body>
+</html>

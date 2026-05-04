@@ -1,0 +1,80 @@
+// ─────────────────────────────────────────────
+// Neo ValidOps — Pug Mixins
+// ─────────────────────────────────────────────
+
+mixin header(activePage)
+  header.header
+    .header__center.center
+      a.header__logo(href="index.html")
+        .header__logo-mark NV
+        .header__logo-text
+          | Neo 
+          span.product-name ValidOps
+      nav.header__nav
+        a.header__link(href="product.html" class=(activePage === 'product' ? 'active' : '')) Product
+        a.header__link(href="use-cases.html" class=(activePage === 'use-cases' ? 'active' : '')) Use Cases
+        a.header__link(href="technology.html" class=(activePage === 'technology' ? 'active' : '')) Technology
+        a.header__link(href="demo.html" class=(activePage === 'demo' ? 'active' : '')) Demo
+        a.header__link(href="company.html" class=(activePage === 'company' ? 'active' : '')) Company
+        a.header__link(href="contact.html" class=(activePage === 'contact' ? 'active' : '')) Contact
+      .header__btns
+        a.btn.btn_transparent(href="demo.html") View Demo
+        a.btn.btn_cyan(href="contact.html") Request Access
+      button.header__burger(id="nav-burger" aria-label="Menu")
+        span
+        span
+        span
+    .header__mobile-nav(id="mobile-nav")
+      a(href="product.html") Product
+      a(href="use-cases.html") Use Cases
+      a(href="technology.html") Technology
+      a(href="demo.html") Demo
+      a(href="company.html") Company
+      a(href="contact.html") Contact
+      a.btn.btn_cyan(href="contact.html" style="margin-top:12px;display:inline-flex;") Request Access
+
+mixin footer
+  footer.footer
+    .center
+      .footer__grid
+        .footer__brand
+          a.footer__logo(href="index.html")
+            .logo-mark NV
+            .logo-text Neo ValidOps
+          p.footer__tagline AI reliability infrastructure for evidence-backed technical workflows.
+
+        .footer__col
+          p.footer__col-title Product
+          ul.footer__col-links
+            li: a(href="product.html") Product
+            li: a(href="use-cases.html") Use Cases
+            li: a(href="technology.html") Technology
+            li: a(href="demo.html") Demo
+
+        .footer__col
+          p.footer__col-title Company
+          ul.footer__col-links
+            li: a(href="company.html") Company
+            li: a(href="contact.html") Contact
+
+        .footer__col
+          p.footer__col-title Legal
+          ul.footer__col-links
+            li: a(href="privacy.html") Privacy Policy
+            li: a(href="terms.html") Terms of Use
+
+      .footer__bottom
+        p.footer__legal © 2026 Neo Technology Solutions LLC. Neo ValidOps is a product of Neo Technology Solutions LLC.
+        .footer__legal-links
+          a(href="privacy.html") Privacy
+          a(href="terms.html") Terms
+
+      p.footer__disclaimer Neo ValidOps supports technical review and evidence organization. It does not replace professional engineering, scientific, legal, regulatory, medical, or security review. Validation status reflects available project evidence and configured criteria, not universal proof.
+
+mixin badge(status)
+  - var cls = 'badge--' + status.toLowerCase()
+  span.badge(class=cls)= status
+
+mixin statusBadge(status)
+  - var statusMap = { 'Validated': 'badge--validated', 'Ambiguous': 'badge--ambiguous', 'Unsupported': 'badge--unsupported', 'Blocked': 'badge--blocked' }
+  span.badge(class=statusMap[status] || '')= status

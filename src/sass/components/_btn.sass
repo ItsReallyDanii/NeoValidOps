@@ -1,0 +1,45 @@
+// ── Buttons (thin wrapper — main defs in _common.sass)
+.btn
+  display: inline-flex
+  align-items: center
+  gap: 8px
+  padding: 13px 28px
+  border-radius: 8px
+  +fi
+  font-size: 15px
+  font-weight: 600
+  cursor: pointer
+  transition: all 0.25s ease
+  border: none
+  text-decoration: none
+
+.btn_primary, .btn_cyan
+  background: $cyan
+  color: $bg-deep
+  box-shadow: 0 0 20px rgba($cyan, 0.25)
+  &:hover
+    background: lighten($cyan, 8%)
+    color: $bg-deep
+    box-shadow: 0 0 32px rgba($cyan, 0.4)
+    transform: translateY(-1px)
+
+.btn_outline, .btn_transparent
+  background: transparent
+  color: $text-primary
+  border: 1px solid $border-hi
+  &:hover
+    border-color: $cyan
+    color: $cyan
+    background: rgba($cyan, 0.05)
+
+.btn_dark
+  background: $bg-surface
+  color: $text-primary
+  border: 1px solid $border
+  &:hover
+    border-color: $border-hi
+    background: $bg-card-hi
+
+.btn_sm
+  padding: 9px 20px
+  font-size: 13px

@@ -1,0 +1,64 @@
+extends layouts/_layout
+
+block content
+  - var title = 'Contact | Neo ValidOps'
+  - var description = 'Contact Neo ValidOps for early access, technical review, partnership, or startup-program inquiries.'
+  - var activePage = 'contact'
+
+  //- HERO
+  section.page-hero
+    .center
+      .eyebrow Contact
+      h1.section-title Contact Neo ValidOps
+      p.section-body For early access, technical review, partnership, or startup-program inquiries, contact Neo Technology Solutions LLC.
+
+  //- CONTACT
+  section.section.section--alt
+    .center
+      .contact__grid
+        .contact__intro
+          h3.contact__headline Get in touch.
+          p.contact__body Tell us what you are building, what kind of technical artifacts you need to review, and what evidence workflow you are trying to improve.
+          .contact__cards
+            .contact__card
+              .card-label Early access
+              .card-desc For technical teams interested in testing claim extraction, evidence mapping, and validation status workflows.
+            .contact__card
+              .card-label Startup program inquiries
+              .card-desc For startup accelerators, cloud programs, infrastructure partners, or ecosystem reviewers.
+            .contact__card
+              .card-label Technical review
+              .card-desc For teams evaluating whether Neo ValidOps fits AI-assisted engineering, simulation, or research workflows.
+
+          .panel(style="margin-top:32px;")
+            h5(style="color:#EFF3F8;margin-bottom:10px;font-size:14px;") Email
+            //- TODO: Replace with active Neo ValidOps domain email before launch.
+            a(href="mailto:hello@neovalidops.com" style="color:#00C2FF;font-size:14px;") hello@neovalidops.com
+
+        .contact__form
+          h4(style="color:#EFF3F8;margin-bottom:28px;font-size:18px;font-family:'Space Grotesk',sans-serif;font-weight:600;") Request access or contact the team
+          form(action="#" method="post" id="contact-form")
+            .contact__field
+              label(for="contact-name") Name
+              input#contact-name(type="text" name="name" placeholder="Your name" required)
+            .contact__field
+              label(for="contact-email") Email
+              input#contact-email(type="email" name="email" placeholder="you@example.com" required)
+            .contact__field
+              label(for="contact-org") Organization
+              input#contact-org(type="text" name="organization" placeholder="Company or project name")
+            .contact__field
+              label(for="contact-inquiry") Inquiry type
+              select#contact-inquiry(name="inquiry_type")
+                option(value="") Select inquiry type
+                option(value="early-access") Early access
+                option(value="technical-review") Technical review
+                option(value="partnership") Partnership
+                option(value="startup-program") Startup program
+                option(value="other") Other
+            .contact__field
+              label(for="contact-message") Message
+              textarea#contact-message(name="message" placeholder="Tell us what you are building and what evidence workflow you are trying to improve.")
+            p.contact__helper Tell us what you are building, what kind of technical artifacts you need to review, and what evidence workflow you are trying to improve.
+            button.btn.btn_cyan(type="submit" id="contact-submit" style="width:100%;justify-content:center;") Send Message
+            p.contact__disclaimer Neo ValidOps is currently in early development. Product capabilities, integrations, and access may change as the platform evolves.

@@ -1,0 +1,210 @@
+// ── Pricing (used for CTA / final call sections)
+.cta-section
+  text-align: center
+  padding: 96px 0
+  position: relative
+  overflow: hidden
+
+  &::before
+    content: ''
+    position: absolute
+    inset: 0
+    background: radial-gradient(ellipse 600px 400px at 50% 50%, rgba($cyan, 0.05), transparent)
+    pointer-events: none
+
+  &__eyebrow
+    +chip
+    color: $cyan
+    margin-bottom: 20px
+    display: block
+
+  &__headline
+    +h2
+    color: $text-primary
+    margin-bottom: 20px
+    +m
+      font-size: 32px
+
+  &__body
+    +body-lg
+    color: $text-secondary
+    max-width: 580px
+    margin: 0 auto 40px
+
+  &__btns
+    display: flex
+    align-items: center
+    justify-content: center
+    gap: 16px
+    flex-wrap: wrap
+
+// ── Demo before/after
+.demo-section
+  &__panel
+    background: $bg-card
+    border: 1px solid $border
+    border-radius: 16px
+    overflow: hidden
+    margin-bottom: 48px
+
+  &__panel-header
+    padding: 16px 24px
+    background: $bg-surface
+    border-bottom: 1px solid $border
+    display: flex
+    align-items: center
+    justify-content: space-between
+
+  &__panel-title
+    +h6
+    color: $text-primary
+
+  &__panel-body
+    padding: 24px
+
+  &__raw-text
+    +body
+    color: $text-secondary
+    font-style: italic
+    line-height: 1.7
+    padding: 20px
+    background: $bg-surface
+    border-radius: 8px
+    border-left: 3px solid $border
+
+  &__label
+    +chip
+    color: $text-muted
+    margin-bottom: 12px
+    display: block
+
+// ── Audit export mockup
+.audit-export
+  background: $bg-deep
+  border: 1px solid $border
+  border-radius: 12px
+  overflow: hidden
+
+  &__header
+    display: flex
+    align-items: center
+    gap: 10px
+    padding: 14px 20px
+    background: $bg-surface
+    border-bottom: 1px solid $border
+    +mono
+    font-size: 13px
+    color: $text-muted
+
+  &__tree
+    padding: 20px
+    display: flex
+    flex-direction: column
+    gap: 6px
+
+  &__folder
+    +mono
+    font-size: 13px
+    color: $text-secondary
+
+  &__file
+    +mono
+    font-size: 12px
+    color: $cyan
+    padding-left: 20px
+    display: flex
+    align-items: center
+    gap: 8px
+    &::before
+      content: '├─'
+      color: $text-muted
+    &:last-child::before
+      content: '└─'
+
+// ── Risk notes panel
+.risk-panel
+  background: rgba($status-unsupported, 0.04)
+  border: 1px solid rgba($status-unsupported, 0.2)
+  border-radius: 12px
+  padding: 24px
+
+  &__header
+    display: flex
+    align-items: center
+    gap: 10px
+    margin-bottom: 16px
+    +h6
+    color: $status-ambiguous
+
+  &__items
+    display: flex
+    flex-direction: column
+    gap: 10px
+
+  &__item
+    display: flex
+    align-items: flex-start
+    gap: 10px
+    +body-small
+    color: $text-secondary
+    line-height: 1.6
+    &::before
+      content: '⚠'
+      color: $status-ambiguous
+      flex-shrink: 0
+      margin-top: 1px
+
+// ── Use cases table
+.use-cases-table
+  width: 100%
+  border-collapse: collapse
+  background: $bg-card
+  border-radius: 12px
+  overflow: hidden
+  border: 1px solid $border
+
+  th
+    +chip
+    color: $text-muted
+    padding: 14px 20px
+    text-align: left
+    background: $bg-surface
+    border-bottom: 1px solid $border
+
+  td
+    padding: 16px 20px
+    border-bottom: 1px solid $border
+    +body-small
+    color: $text-secondary
+    vertical-align: top
+    &:first-child
+      color: $text-primary
+      font-weight: 600
+
+  tr:last-child td
+    border-bottom: none
+
+  tr:hover td
+    background: rgba($border, 0.3)
+
+// ── Tech integration groups
+.integration-group
+  margin-bottom: 32px
+  &__title
+    +h6
+    color: $text-primary
+    margin-bottom: 12px
+    padding-bottom: 10px
+    border-bottom: 1px solid $border
+  &__items
+    display: flex
+    flex-wrap: wrap
+    gap: 8px
+    list-style: none
+    li
+      +body-small
+      color: $text-secondary
+      background: $bg-surface
+      border: 1px solid $border
+      padding: 6px 14px
+      border-radius: 6px

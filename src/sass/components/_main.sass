@@ -1,0 +1,218 @@
+// ── Hero / Main section
+.hero
+  padding: 140px 0 100px
+  position: relative
+  overflow: hidden
+  +t
+    padding: 120px 0 80px
+  +m
+    padding: 100px 0 60px
+
+  &::before
+    content: ''
+    position: absolute
+    top: -200px
+    right: -200px
+    width: 700px
+    height: 700px
+    background: radial-gradient(circle, rgba($cyan, 0.06) 0%, transparent 70%)
+    pointer-events: none
+
+  &__content
+    max-width: 680px
+    position: relative
+    z-index: 1
+
+  &__headline
+    +h1
+    color: $text-primary
+    margin-bottom: 24px
+    line-height: 1.1
+    +m
+      font-size: 36px
+    span
+      color: $cyan
+
+  &__subheadline
+    +body-lg
+    color: $text-secondary
+    margin-bottom: 40px
+    max-width: 560px
+
+  &__ctabar
+    display: flex
+    align-items: center
+    gap: 16px
+    flex-wrap: wrap
+    margin-bottom: 56px
+
+  &__badges
+    display: flex
+    align-items: center
+    gap: 12px
+    flex-wrap: wrap
+    .hero-badge
+      +chip
+      color: $text-muted
+      border: 1px solid $border
+      padding: 6px 14px
+      border-radius: 100px
+      background: $bg-surface
+
+  &__microcopy
+    +body-small
+    color: $text-muted
+    margin-top: 16px
+
+  &__dashboard
+    position: relative
+    z-index: 1
+    margin-top: 64px
+
+// ── Dashboard mockup
+.dashboard-mock
+  background: $bg-card
+  border: 1px solid $border
+  border-radius: 16px
+  overflow: hidden
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5), 0 0 60px rgba($cyan, 0.04)
+
+  &__header
+    display: flex
+    align-items: center
+    gap: 8px
+    padding: 14px 20px
+    background: $bg-surface
+    border-bottom: 1px solid $border
+    .dot
+      width: 10px
+      height: 10px
+      border-radius: 50%
+      &--red
+        background: #EF4444
+      &--yellow
+        background: #F59E0B
+      &--green
+        background: #22C55E
+    .mock-title
+      +mono
+      color: $text-muted
+      font-size: 12px
+      margin-left: 8px
+
+  &__body
+    padding: 0
+    overflow-x: auto
+
+  &__row-header
+    display: grid
+    grid-template-columns: 3fr 2fr 1fr 1fr
+    padding: 10px 20px
+    background: rgba($bg-surface, 0.8)
+    border-bottom: 1px solid $border
+    +m
+      grid-template-columns: 2fr 1fr 1fr
+    .col-label
+      +chip
+      color: $text-muted
+
+  &__row
+    display: grid
+    grid-template-columns: 3fr 2fr 1fr 1fr
+    padding: 16px 20px
+    border-bottom: 1px solid $border
+    transition: background 0.15s ease
+    +m
+      grid-template-columns: 2fr 1fr 1fr
+    &:last-child
+      border-bottom: none
+    &:hover
+      background: rgba($border, 0.2)
+    .claim-text
+      +body-small
+      color: $text-primary
+      line-height: 1.5
+    .evidence-text
+      +mono
+      color: $cyan
+      font-size: 12px
+      line-height: 1.5
+    .risk-text
+      +body-small
+      color: $text-secondary
+
+// ── Workflow steps
+.workflow
+  counter-reset: workflow-step
+
+  &__steps
+    display: flex
+    flex-direction: column
+    gap: 0
+
+  &__step
+    display: grid
+    grid-template-columns: 80px 1fr
+    gap: 32px
+    position: relative
+    +m
+      grid-template-columns: 48px 1fr
+      gap: 20px
+    &:not(:last-child)::before
+      content: ''
+      position: absolute
+      top: 60px
+      left: 39px
+      bottom: 0
+      width: 2px
+      background: linear-gradient($border, transparent)
+      +m
+        left: 23px
+
+  &__number
+    width: 56px
+    height: 56px
+    border-radius: 12px
+    background: $bg-surface
+    border: 1px solid $border
+    display: flex
+    align-items: center
+    justify-content: center
+    flex-shrink: 0
+    +fp
+    font-size: 18px
+    font-weight: 700
+    color: $cyan
+    +m
+      width: 40px
+      height: 40px
+      font-size: 14px
+      border-radius: 8px
+
+  &__content
+    padding-bottom: 48px
+
+  &__title
+    +h5
+    color: $text-primary
+    margin-bottom: 10px
+
+  &__body
+    +body-small
+    color: $text-secondary
+    line-height: 1.7
+    margin-bottom: 16px
+
+  &__items
+    display: flex
+    flex-wrap: wrap
+    gap: 8px
+    list-style: none
+    li
+      +mono
+      font-size: 12px
+      color: $cyan
+      background: rgba($cyan, 0.07)
+      padding: 4px 10px
+      border-radius: 4px
+      border: 1px solid rgba($cyan, 0.15)

@@ -1,0 +1,230 @@
+extends layouts/_layout
+
+block content
+  - var title = 'Technology | Neo ValidOps'
+  - var description = 'Neo ValidOps uses artifact ingestion, claim extraction, evidence matching, validation classification, and audit exports to support AI reliability workflows.'
+  - var activePage = 'technology'
+
+  //- HERO
+  section.page-hero
+    .center
+      .eyebrow Technology
+      h1.section-title Technical architecture for evidence-backed AI workflows.
+      p.section-body Neo ValidOps is designed around a simple technical principle: a claim is not the same thing as evidence. The platform keeps them separate, links them explicitly, and produces reviewable validation records.
+
+  //- ARCHITECTURE
+  section.section.section--alt
+    .center
+      .eyebrow System Architecture
+      h2.section-title Artifact Ingestion → Claim Extraction → Evidence Matching → Validation Classification → Risk Flagging → Audit Export
+      .arch-flow
+        .arch-flow__step
+          .arch-flow__num 01
+          h4.arch-flow__title Artifact Ingestion
+          p.arch-flow__body Collect project materials from repositories, documents, structured logs, simulation folders, and AI-generated reports.
+        .arch-flow__step
+          .arch-flow__num 02
+          h4.arch-flow__title Claim Extraction
+          p.arch-flow__body Identify technical claims, assumptions, completion statements, validation language, and performance assertions.
+        .arch-flow__step
+          .arch-flow__num 03
+          h4.arch-flow__title Evidence Matching
+          p.arch-flow__body Connect claims to supporting artifacts, metrics, files, commits, manifests, or reviewer notes.
+        .arch-flow__step
+          .arch-flow__num 04
+          h4.arch-flow__title Validation Classification
+          p.arch-flow__body Assign status labels based on available evidence and configured criteria.
+
+      .arch-flow(style="margin-top:0;border-top:1px solid #1E2F45;")
+        .arch-flow__step
+          .arch-flow__num 05
+          h4.arch-flow__title Risk Flagging
+          p.arch-flow__body Detect overclaiming, missing benchmarks, missing tests, unclear methodology, stale metrics, or unsupported conclusions.
+        .arch-flow__step
+          .arch-flow__num 06
+          h4.arch-flow__title Audit Export
+          p.arch-flow__body Generate human-readable and machine-readable packets for review.
+
+  //- CORE DATA OBJECTS
+  section.section
+    .center
+      .eyebrow Core Data Objects
+      h2.section-title Core data objects
+      .ev-table-wrap
+        table.ev-table
+          thead
+            tr
+              th Object
+              th Description
+          tbody
+            tr
+              td Claim
+              td A statement extracted from project materials that requires evidence or qualification.
+            tr
+              td Evidence
+              td A file, metric, log, commit, manifest, screenshot, report, or reviewer note supporting or challenging a claim.
+            tr
+              td Artifact
+              td Any input or output file with provenance, path, metadata, and version context.
+            tr
+              td Run
+              td A processing, experiment, evaluation, or review execution record.
+            tr
+              td Validation Status
+              td A classification describing current evidence strength.
+            tr
+              td Risk Note
+              td A warning about unsupported, ambiguous, stale, or overextended claims.
+            tr
+              td Audit Export
+              td A structured packet containing claims, evidence, artifacts, risks, and reviewer-safe summaries.
+
+  //- VALIDATION MODEL
+  section.section.section--alt
+    .center
+      .eyebrow Validation Model
+      h2.section-title Validation is evidence-scoped.
+      p.section-body Neo ValidOps does not declare universal proof. It assigns validation status based on available project evidence and configured review criteria.
+      .status-grid
+        .status-card.status-card--validated
+          span.badge.badge--validated Validated
+          h4.status-card__name Validated
+          p.status-card__desc The claim is supported by linked evidence and defined criteria.
+        .status-card.status-card--ambiguous
+          span.badge.badge--ambiguous Ambiguous
+          h4.status-card__name Ambiguous
+          p.status-card__desc Some evidence exists, but the claim is too broad, the sample is too small, or the evidence does not fully support the conclusion.
+        .status-card.status-card--unsupported
+          span.badge.badge--unsupported Unsupported
+          h4.status-card__name Unsupported
+          p.status-card__desc The available materials do not contain sufficient evidence for the claim.
+        .status-card.status-card--blocked
+          span.badge.badge--blocked Blocked
+          h4.status-card__name Blocked
+          p.status-card__desc The system cannot evaluate the claim because required files, metrics, tests, controls, or dependencies are missing.
+
+  //- PLANNED INTEGRATIONS
+  section.section
+    .center
+      .eyebrow Integrations
+      h2.section-title Built for technical artifact ecosystems.
+      .grid-2
+        div
+          .integration-group
+            h4.integration-group__title Developer workflows
+            ul.integration-group__items
+              li GitHub repositories
+              li Markdown documentation
+              li Pull request summaries
+              li Test outputs
+              li CI/CD logs
+          .integration-group
+            h4.integration-group__title Cloud infrastructure
+            ul.integration-group__items
+              li Object storage
+              li Serverless processing
+              li Containerized audit jobs
+              li Role-based workspace isolation
+              li Export history
+        div
+          .integration-group
+            h4.integration-group__title AI and model APIs
+            ul.integration-group__items
+              li Claim extraction
+              li Evidence comparison
+              li Risk classification
+              li Suggested safer wording
+              li Human-in-the-loop review
+          .integration-group
+            h4.integration-group__title Research and simulation
+            ul.integration-group__items
+              li CSV/JSON metrics
+              li Run manifests
+              li Simulation logs
+              li Experiment notes
+              li Benchmark summaries
+          .integration-group
+            h4.integration-group__title Reporting outputs
+            ul.integration-group__items
+              li Markdown reports
+              li JSON evidence maps
+              li CSV claim tables
+              li PDF-ready summaries
+              li Reviewer packets
+
+  //- TECHNICAL PRINCIPLES
+  section.section.section--alt
+    .center
+      .eyebrow Principles
+      h2.section-title Technical principles
+      .features__grid
+        .features__card
+          h4.features__title Claims and evidence are separate objects
+          p.features__body A sentence in a report is not treated as proof. It must link to evidence.
+        .features__card
+          h4.features__title Provenance is preserved
+          p.features__body Artifacts should retain source paths, version context, timestamps, and review state.
+        .features__card
+          h4.features__title Ambiguity is first-class
+          p.features__body A claim can be useful without being fully validated.
+        .features__card
+          h4.features__title Human review remains central
+          p.features__body AI assists extraction and organization, but expert review determines final interpretation.
+        .features__card
+          h4.features__title Outputs should be portable
+          p.features__body Teams should be able to export evidence packets outside the platform.
+
+  //- EXAMPLE OUTPUT
+  section.section
+    .center
+      .eyebrow Example
+      h2.section-title Example evidence record
+      .split-layout
+        div
+          .panel
+            h5(style="color:#EFF3F8;margin-bottom:12px;") Claim:
+            p.demo-section__raw-text "The descriptor pipeline validated the generated geometry."
+            h5(style="color:#EFF3F8;margin:20px 0 12px;") Evidence found:
+            ul.workflow__items
+              li manifest.json
+              li summary.json
+              li descriptor output table
+              li run log
+        div
+          .panel
+            h5(style="color:#00C2FF;margin-bottom:12px;") Analysis:
+            p(style="font-size:14px;color:#8FA3BD;line-height:1.7;margin-bottom:16px;") The claim uses "validated" too broadly. The evidence supports artifact processing, not physical or performance validation.
+            .row-sm(style="margin-bottom:16px;")
+              span.badge.badge--ambiguous Ambiguous
+            h5(style="color:#EFF3F8;margin-bottom:10px;") Suggested wording:
+            p(style="font-size:13px;color:#8FA3BD;font-style:italic;line-height:1.7;") "The descriptor pipeline processed the generated geometry and produced summary outputs under the current software protocol."
+
+  //- INFRASTRUCTURE
+  section.section.section--alt
+    .center
+      .eyebrow Infrastructure
+      h2.section-title Cloud-native by design.
+      p.section-body Neo ValidOps is designed for modern cloud deployment using secure artifact storage, scalable processing jobs, structured evidence databases, and model-assisted review pipelines.
+      .features__grid
+        .features__card
+          .features__icon 🗄️
+          h4.features__title Object storage
+          p.features__body Secure, scalable artifact storage for files, logs, reports, and run outputs.
+        .features__card
+          .features__icon ⚙️
+          h4.features__title Processing workers
+          p.features__body Parsing and evidence-matching jobs that run at project scale.
+        .features__card
+          .features__icon 🧠
+          h4.features__title Model API access
+          p.features__body AI-assisted extraction and classification with human-in-the-loop review.
+        .features__card
+          .features__icon 📊
+          h4.features__title Dashboard layer
+          p.features__body Review interface for claim tables, status panels, and evidence maps.
+        .features__card
+          .features__icon 📤
+          h4.features__title Export pipeline
+          p.features__body Structured audit packet generation in Markdown, JSON, and CSV.
+
+      p.disclaimer Neo ValidOps supports technical review and evidence organization. It does not replace professional engineering, scientific, legal, regulatory, medical, or security review. Validation status reflects available project evidence and configured criteria, not universal proof.

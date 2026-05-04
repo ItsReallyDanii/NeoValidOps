@@ -1,0 +1,132 @@
+// ─────────────────────────────────────────────
+// Neo ValidOps — Design System Variables
+// ─────────────────────────────────────────────
+
+// ── Media queries
+=w
+  @media only screen and (max-width: 1419px)
+    @content
+=x
+  @media only screen and (max-width: 1339px)
+    @content
+=d
+  @media only screen and (max-width: 1179px)
+    @content
+=t
+  @media only screen and (max-width: 1023px)
+    @content
+=m
+  @media only screen and (max-width: 767px)
+    @content
+=a
+  @media only screen and (max-width: 639px)
+    @content
+=s
+  @media only screen and (max-width: 474px)
+    @content
+
+// ── Font families
+=fi
+  font-family: 'Inter', sans-serif
+=fp
+  font-family: 'Space Grotesk', sans-serif
+=fm
+  font-family: 'JetBrains Mono', 'Fira Code', monospace
+
+// ── Color palette — Neo ValidOps dark enterprise
+$bg-deep:       #080D14
+$bg-base:       #0C1420
+$bg-surface:    #101927
+$bg-card:       #131E2D
+$bg-card-hi:    #172234
+$border:        #1E2F45
+$border-hi:     #263D5A
+
+$text-primary:  #EFF3F8
+$text-secondary: #8FA3BD
+$text-muted:    #5C7A9A
+
+$cyan:          #00C2FF
+$cyan-dim:      #0096C7
+$cyan-glow:     rgba(0, 194, 255, 0.15)
+$blue:          #3B82F6
+$blue-dim:      #1D4ED8
+
+// Status colors
+$status-validated:  #22C55E
+$status-ambiguous:  #F59E0B
+$status-unsupported: #EF4444
+$status-blocked:    #8B5CF6
+
+// Legacy compat
+$black:     $bg-deep
+$white:     $text-primary
+$gray:      $text-secondary
+$primary:   $cyan
+$dark:      $bg-surface
+$dark-bg:   $bg-card
+
+// ── Typography scale
+=d1
+  +fp
+  font-size: 72px
+  line-height: 1.1
+  font-weight: 700
+=d2
+  +fp
+  font-size: 64px
+  line-height: 1.1
+  font-weight: 700
+=h1
+  +fp
+  font-size: 52px
+  line-height: 1.15
+  font-weight: 700
+=h2
+  +fp
+  font-size: 40px
+  line-height: 1.2
+  font-weight: 700
+=h3
+  +fp
+  font-size: 32px
+  line-height: 1.25
+  font-weight: 600
+=h4
+  +fp
+  font-size: 24px
+  line-height: 1.3
+  font-weight: 600
+=h5
+  +fp
+  font-size: 20px
+  line-height: 1.4
+  font-weight: 600
+=h6
+  +fp
+  font-size: 16px
+  line-height: 1.5
+  font-weight: 600
+=body-lg
+  +fi
+  font-size: 18px
+  line-height: 1.7
+=body
+  +fi
+  font-size: 16px
+  line-height: 1.7
+=body-small
+  +fi
+  font-size: 14px
+  line-height: 1.6
+=mono
+  +fm
+  font-size: 13px
+  line-height: 1.5
+=chip
+  +fi
+  font-size: 11px
+  line-height: 1.4
+  font-weight: 700
+  text-transform: uppercase
+  letter-spacing: 0.12em

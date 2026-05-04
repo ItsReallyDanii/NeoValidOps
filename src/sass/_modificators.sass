@@ -1,0 +1,117 @@
+// ── Modificators (dark mode and page-level overrides)
+// Neo ValidOps is dark-only; dark mode is the default
+
+body
+  background: $bg-deep
+
+// Page class helpers
+.page
+  min-height: 100vh
+  display: flex
+  flex-direction: column
+
+  .main-content
+    flex: 1
+    padding-top: 72px
+
+// Highlight / glow accent
+.text-cyan
+  color: $cyan
+
+.text-muted
+  color: $text-muted
+
+.text-secondary
+  color: $text-secondary
+
+// Section alternating backgrounds
+.section--alt
+  background: $bg-base
+
+.section--surface
+  background: $bg-surface
+
+// Inline mono spans
+code
+  +mono
+  color: $cyan
+  background: rgba($cyan, 0.07)
+  padding: 2px 6px
+  border-radius: 4px
+
+// Separator line in sections
+.section-sep
+  border: none
+  border-top: 1px solid $border
+  margin: 64px 0
+
+// Two-col text/visual layout
+.split-layout
+  display: grid
+  grid-template-columns: 1fr 1fr
+  gap: 64px
+  align-items: center
+  +t
+    grid-template-columns: 1fr
+    gap: 48px
+
+// Vertical stack helpers
+.stack-sm
+  display: flex
+  flex-direction: column
+  gap: 12px
+
+.stack-md
+  display: flex
+  flex-direction: column
+  gap: 24px
+
+.stack-lg
+  display: flex
+  flex-direction: column
+  gap: 48px
+
+// Inline flex row helpers
+.row-sm
+  display: flex
+  align-items: center
+  gap: 12px
+  flex-wrap: wrap
+
+.row-md
+  display: flex
+  align-items: center
+  gap: 20px
+  flex-wrap: wrap
+
+// Legal / long-form text
+.prose
+  max-width: 800px
+  h1, h2, h3, h4, h5, h6
+    +fp
+    color: $text-primary
+    margin-top: 40px
+    margin-bottom: 16px
+  h1
+    font-size: 40px
+  h2
+    font-size: 28px
+  h3
+    font-size: 20px
+  p
+    +body
+    color: $text-secondary
+    line-height: 1.8
+    margin-bottom: 20px
+  ul, ol
+    padding-left: 24px
+    margin-bottom: 20px
+    li
+      +body
+      color: $text-secondary
+      line-height: 1.7
+      margin-bottom: 6px
+  a
+    color: $cyan
+    &:hover
+      text-decoration: underline

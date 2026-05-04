@@ -1,0 +1,218 @@
+// ── Features / Module cards
+.features
+  &__grid
+    display: grid
+    grid-template-columns: repeat(3, 1fr)
+    gap: 20px
+    +d
+      grid-template-columns: 1fr 1fr
+    +m
+      grid-template-columns: 1fr
+
+  &__card
+    @extend .card
+    display: flex
+    flex-direction: column
+    gap: 14px
+
+  &__icon
+    width: 44px
+    height: 44px
+    border-radius: 10px
+    background: rgba($cyan, 0.1)
+    border: 1px solid rgba($cyan, 0.2)
+    display: flex
+    align-items: center
+    justify-content: center
+    font-size: 20px
+
+  &__title
+    +h6
+    color: $text-primary
+
+  &__body
+    +body-small
+    color: $text-secondary
+    line-height: 1.7
+
+// ── Status system cards
+.status-grid
+  display: grid
+  grid-template-columns: repeat(4, 1fr)
+  gap: 16px
+  +d
+    grid-template-columns: 1fr 1fr
+  +m
+    grid-template-columns: 1fr
+
+.status-card
+  background: $bg-card
+  border: 1px solid $border
+  border-radius: 12px
+  padding: 24px
+  display: flex
+  flex-direction: column
+  gap: 10px
+  transition: border-color 0.2s ease
+
+  &--validated
+    border-top: 3px solid $status-validated
+  &--ambiguous
+    border-top: 3px solid $status-ambiguous
+  &--unsupported
+    border-top: 3px solid $status-unsupported
+  &--blocked
+    border-top: 3px solid $status-blocked
+
+  &__label
+    +chip
+
+  &__name
+    +h6
+    color: $text-primary
+
+  &__desc
+    +body-small
+    color: $text-secondary
+    line-height: 1.6
+
+// ── Problem cards
+.problem-grid
+  display: grid
+  grid-template-columns: repeat(2, 1fr)
+  gap: 20px
+  +m
+    grid-template-columns: 1fr
+
+.problem-card
+  @extend .card
+  display: flex
+  flex-direction: column
+  gap: 12px
+
+  &__icon
+    font-size: 24px
+
+  &__title
+    +h6
+    color: $text-primary
+
+  &__body
+    +body-small
+    color: $text-secondary
+    line-height: 1.7
+
+// ── Architecture flow
+.arch-flow
+  display: grid
+  grid-template-columns: repeat(4, 1fr)
+  gap: 0
+  position: relative
+  +d
+    grid-template-columns: 1fr 1fr
+  +m
+    grid-template-columns: 1fr
+
+  &__step
+    padding: 24px
+    border-right: 1px solid $border
+    position: relative
+    +d
+      border-right: none
+      border-bottom: 1px solid $border
+    +m
+      border-right: none
+      border-bottom: 1px solid $border
+    &:last-child
+      border-right: none
+      border-bottom: none
+
+  &__num
+    +chip
+    color: $cyan
+    margin-bottom: 12px
+
+  &__title
+    +h6
+    color: $text-primary
+    margin-bottom: 8px
+
+  &__body
+    +body-small
+    color: $text-secondary
+    line-height: 1.6
+
+// ── Evidence table wrapper
+.ev-table-wrap
+  background: $bg-card
+  border: 1px solid $border
+  border-radius: 12px
+  overflow: hidden
+  margin-top: 24px
+
+// ── Founder / company card
+.founder-card
+  display: grid
+  grid-template-columns: 120px 1fr
+  gap: 32px
+  align-items: start
+  background: $bg-card
+  border: 1px solid $border
+  border-radius: 16px
+  padding: 36px
+  +m
+    grid-template-columns: 1fr
+
+  &__avatar
+    width: 96px
+    height: 96px
+    border-radius: 16px
+    background: linear-gradient(135deg, $cyan-dim, $blue)
+    display: flex
+    align-items: center
+    justify-content: center
+    +fp
+    font-size: 32px
+    font-weight: 700
+    color: $bg-deep
+
+  &__name
+    +h5
+    color: $text-primary
+    margin-bottom: 4px
+
+  &__title-text
+    +body-small
+    color: $cyan
+    margin-bottom: 16px
+
+  &__bio
+    +body-small
+    color: $text-secondary
+    line-height: 1.7
+
+  &__tags
+    display: flex
+    flex-wrap: wrap
+    gap: 8px
+    margin-top: 16px
+
+// ── Company facts table
+.facts-table
+  width: 100%
+  border-collapse: collapse
+  +body-small
+  tr
+    border-bottom: 1px solid $border
+    &:last-child
+      border-bottom: none
+  th
+    color: $text-muted
+    text-align: left
+    padding: 14px 20px
+    width: 180px
+    background: $bg-surface
+    +chip
+  td
+    color: $text-primary
+    padding: 14px 20px

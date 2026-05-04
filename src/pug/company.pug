@@ -1,0 +1,119 @@
+extends layouts/_layout
+
+block content
+  - var title = 'Company | Neo ValidOps'
+  - var description = 'Neo ValidOps is developed by Neo Technology Solutions LLC, a Texas-based company building AI reliability infrastructure for technical teams.'
+  - var activePage = 'company'
+
+  //- HERO
+  section.page-hero
+    .center
+      .eyebrow Company
+      h1.section-title Neo Technology Solutions builds AI reliability infrastructure.
+      p.section-body Neo ValidOps is developed by Neo Technology Solutions LLC, a Texas-based technology company founded in 2022. The company builds software for evidence-backed technical workflows, with an initial focus on claim validation, artifact tracking, and audit-ready project status for teams using AI agents, simulations, and research automation.
+
+  //- PRODUCT COMPANY
+  section.section.section--alt
+    .center
+      .eyebrow Positioning
+      h2.section-title A product company, focused on technical evidence.
+      p.section-body Neo Technology Solutions is developing Neo ValidOps as a software product for technical teams that need clearer evidence trails across AI-generated work. The product is designed to help teams separate validated progress from ambiguous, unsupported, or blocked claims.
+      .features__grid
+        .features__card
+          h4.features__title Software product
+          p.features__body Neo ValidOps is owned and developed by Neo Technology Solutions LLC.
+        .features__card
+          h4.features__title AI reliability infrastructure
+          p.features__body Focused on claim validation, evidence tracking, and audit-ready project status.
+        .features__card
+          h4.features__title Built for technical teams
+          p.features__body Designed for teams using AI-assisted workflows, coding agents, simulations, and research automation.
+        .features__card
+          h4.features__title Evidence-centered design
+          p.features__body Built around claims, evidence, artifacts, and validation status — not generic summaries.
+
+  //- FOUNDER
+  section.section
+    .center
+      .eyebrow Founder
+      h2.section-title Built by a technical operator.
+      .founder-card
+        .founder-card__avatar DS
+        div
+          h3.founder-card__name Daniel Sleiman
+          p.founder-card__title-text Founder &amp; CEO
+          p.founder-card__bio Daniel Sleiman is the founder and CEO of Neo Technology Solutions LLC. His background spans cloud support, IT administration, technical project work, automation, and AI-assisted engineering workflows. His work focuses on making technical systems easier to inspect, validate, and communicate.
+          .founder-card__tags
+            span.badge.badge--validated Cloud support
+            span.badge.badge--validated IT administration
+            span.badge.badge--validated Technical project specialist
+            span.badge.badge--validated AI-assisted engineering workflows
+
+  //- WHY WE EXIST
+  section.section.section--alt
+    .center
+      .eyebrow Mission
+      h2.section-title Why we are building Neo ValidOps
+      p.section-body AI tools can now generate technical work faster than teams can verify it. That creates a gap between output and confidence. Neo ValidOps exists to close that gap by organizing claims, evidence, artifacts, risk notes, and validation status into a reviewer-ready system.
+      .panel(style="max-width:640px;margin-top:32px;")
+        h5(style="color:#00C2FF;margin-bottom:10px;") Core belief
+        p(style="font-size:15px;color:#EFF3F8;font-style:italic;line-height:1.7;") Technical progress should be easy to inspect without overstating what has been proven.
+
+  //- FOCUS AREAS
+  section.section
+    .center
+      .eyebrow Focus Areas
+      h2.section-title Product focus areas
+      .features__grid
+        .features__card
+          .features__icon 📋
+          h4.features__title Claim validation
+          p.features__body Identify what a project is claiming and whether the available evidence supports it.
+        .features__card
+          .features__icon 📦
+          h4.features__title Artifact tracking
+          p.features__body Preserve the files, metrics, logs, reports, and run outputs behind a claim.
+        .features__card
+          .features__icon 📤
+          h4.features__title Audit-ready status
+          p.features__body Create clear project status packets for founders, reviewers, partners, and technical teams.
+        .features__card
+          .features__icon 👤
+          h4.features__title Human review
+          p.features__body Keep expert interpretation central while using AI to organize and accelerate the review process.
+
+  //- COMPANY FACTS
+  section.section.section--alt
+    .center
+      .eyebrow Company Facts
+      h2.section-title Company information
+      .ev-table-wrap(style="max-width:640px;")
+        table.facts-table
+          tbody
+            tr
+              th Company
+              td Neo Technology Solutions LLC
+            tr
+              th Product
+              td Neo ValidOps
+            tr
+              th Location
+              td Texas, United States
+            tr
+              th Founded
+              td 2022
+            tr
+              th Focus
+              td AI reliability infrastructure for technical teams
+            tr
+              th Founder
+              td Daniel Sleiman
+
+  //- CLOSING
+  section.cta-section
+    .center
+      h2.cta-section__headline Reliable AI-assisted work starts with evidence.
+      p.cta-section__body Neo ValidOps is being built for technical teams that need to move quickly without losing track of what is proven, ambiguous, unsupported, or blocked.
+      .cta-section__btns
+        a.btn.btn_cyan(href="contact.html") Contact
+        a.btn.btn_outline(href="product.html") View Product

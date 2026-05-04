@@ -1,0 +1,226 @@
+extends layouts/_layout
+
+block content
+  - var title = 'Use Cases | Neo ValidOps'
+  - var description = 'Neo ValidOps supports AI coding agent audits, simulation review, research project status, technical due diligence, and regulated-adjacent evidence workflows.'
+  - var activePage = 'use-cases'
+
+  //- HERO
+  section.page-hero
+    .center
+      .eyebrow Use Cases
+      h1.section-title AI-assisted teams need evidence discipline.
+      p.section-body Neo ValidOps is designed for technical workflows where AI accelerates output, but teams still need to know which claims are supported, ambiguous, unsupported, or blocked.
+
+  //- USE CASE 1
+  section.section.section--alt
+    .center
+      .eyebrow Use Case 01
+      h2.section-title AI coding agent audits
+      .split-layout
+        div
+          p.section-body Coding agents can generate implementation summaries, README updates, test claims, and completion reports faster than teams can verify them.
+          h4(style="color:#EFF3F8;margin-bottom:12px;") Neo ValidOps helps by:
+          ul(style="list-style:none;display:flex;flex-direction:column;gap:8px;")
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Extracting claims from agent summaries
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Linking claims to changed files, tests, and commits
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Flagging unsupported completion language
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Identifying missing tests or build evidence
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Producing a reviewer-safe implementation summary
+        .demo-section__panel
+          .demo-section__panel-header
+            h5.demo-section__panel-title Example review
+          .demo-section__panel-body
+            span.demo-section__label Raw claim
+            p.demo-section__raw-text "The authentication module is production-ready."
+            .ev-table-wrap(style="margin-top:16px;")
+              table.ev-table
+                tbody
+                  tr
+                    td Evidence found
+                    td Implementation files, unit tests
+                  tr
+                    td Missing evidence
+                    td Security review, integration test, deployment check
+                  tr
+                    td Status
+                    td: span.badge.badge--ambiguous Ambiguous
+                  tr
+                    td Safer wording
+                    td Authentication module implementation and unit tests are present; production readiness requires additional review.
+
+  //- USE CASE 2
+  section.section
+    .center
+      .eyebrow Use Case 02
+      h2.section-title Simulation workflow review
+      .split-layout
+        div
+          p.section-body Simulation reports often blur the line between artifact generation, software validation, physical validation, and performance claims.
+          h4(style="color:#EFF3F8;margin-bottom:12px;") Neo ValidOps helps by:
+          ul(style="list-style:none;display:flex;flex-direction:column;gap:8px;")
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Tracking simulation artifacts
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Separating run completion from performance validation
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Linking metrics to claims
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Flagging missing controls or benchmark comparisons
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Preserving uncertainty notes
+        .demo-section__panel
+          .demo-section__panel-header
+            h5.demo-section__panel-title Example review
+          .demo-section__panel-body
+            span.demo-section__label Raw claim
+            p.demo-section__raw-text "The new coldplate geometry has been validated."
+            .ev-table-wrap(style="margin-top:16px;")
+              table.ev-table
+                tbody
+                  tr
+                    td Evidence found
+                    td Simulation output, manifest, descriptor summary
+                  tr
+                    td Missing evidence
+                    td Physical bench validation, comparative thermal benchmark
+                  tr
+                    td Status
+                    td: span.badge.badge--ambiguous Ambiguous
+                  tr
+                    td Safer wording
+                    td Simulation artifacts were generated and descriptor extraction completed; physical validation is not yet complete.
+
+  //- USE CASE 3
+  section.section.section--alt
+    .center
+      .eyebrow Use Case 03
+      h2.section-title Research project status
+      p.section-body AI-assisted research can generate many notes, hypotheses, and summaries. Without structure, speculative statements can become project claims.
+      .status-grid
+        .status-card.status-card--validated
+          span.badge.badge--validated Measured
+          h4.status-card__name Measured
+          p.status-card__desc Findings backed by collected data and recorded methodology.
+        .status-card.status-card--ambiguous
+          span.badge.badge--ambiguous Assumed
+          h4.status-card__name Assumed
+          p.status-card__desc Premises taken as true without direct supporting evidence.
+        .status-card.status-card--ambiguous
+          span.badge.badge--ambiguous Speculative
+          h4.status-card__name Speculative
+          p.status-card__desc Possible conclusions not yet backed by systematic evidence.
+        .status-card.status-card--blocked
+          span.badge.badge--blocked Blocked
+          h4.status-card__name Blocked
+          p.status-card__desc Cannot evaluate — required data or controls are missing.
+
+  //- USE CASE 4
+  section.section
+    .center
+      .eyebrow Use Case 04
+      h2.section-title Technical due diligence
+      p.section-body Investors, accelerators, startup programs, partners, and reviewers need a clear view of what a technical product has actually proven.
+      .split-layout
+        div
+          h4(style="color:#EFF3F8;margin-bottom:12px;") Neo ValidOps helps by:
+          ul(style="list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:24px;")
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Creating a claim table
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Linking evidence to claims
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Generating audit packets
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Highlighting unsupported claims
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Producing reviewer-ready project summaries
+        .panel
+          p(style="font-size:14px;color:#8FA3BD;line-height:1.7;") A startup-program reviewer can see the product claim, available evidence, missing proof, and current validation state without reading the entire project history.
+
+  //- USE CASE 5
+  section.section.section--alt
+    .center
+      .eyebrow Use Case 05
+      h2.section-title Regulated-adjacent AI workflows
+      p.section-body Many teams are not yet under formal compliance requirements, but still need provenance, review history, and careful claim language.
+      .features__grid
+        .features__card
+          h4.features__title Preserving artifact provenance
+          p.features__body Maintain source paths, version context, timestamps, and review state for all artifacts.
+        .features__card
+          h4.features__title Documenting review decisions
+          p.features__body Record what was reviewed, who reviewed it, and what the outcome was.
+        .features__card
+          h4.features__title Tracking evidence strength
+          p.features__body Classify claims by evidence quality rather than treating all outputs as equally valid.
+        .features__card
+          h4.features__title Creating exportable records
+          p.features__body Produce structured packets that survive outside the platform.
+        .features__card
+          h4.features__title Separating speculative from validated
+          p.features__body Keep speculative language clearly distinct from evidence-backed claims.
+      p.disclaimer Neo ValidOps is not a compliance certification system. It supports evidence organization before or alongside formal review.
+
+  //- USE CASE 6
+  section.section
+    .center
+      .eyebrow Use Case 06
+      h2.section-title Founder and accelerator readiness
+      p.section-body Technical founders often have strong projects but weak reviewer packaging. Claims live across repos, notes, screenshots, logs, and AI chats.
+      .split-layout
+        div
+          h4(style="color:#EFF3F8;margin-bottom:16px;") Neo ValidOps converts technical work into:
+          ul(style="list-style:none;display:flex;flex-direction:column;gap:10px;")
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Evidence packets
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Clear current-state summaries
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Progress vs. proof separation
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Startup-program-ready summaries
+            li(style="font-size:14px;color:#8FA3BD;") ✓ Reduced accidental overclaiming
+        .panel
+          h5(style="color:#EFF3F8;margin-bottom:12px;font-size:16px;font-weight:600;") Reviewer question:
+          p(style="font-size:14px;color:#8FA3BD;margin-bottom:16px;font-style:italic;") "What has actually been validated?"
+          h5(style="color:#EFF3F8;margin-bottom:12px;font-size:16px;font-weight:600;") Neo ValidOps output:
+          .row-sm
+            span.badge.badge--validated Validated
+            span.badge.badge--ambiguous Ambiguous
+            span.badge.badge--unsupported Unsupported
+            span.badge.badge--blocked Blocked
+          p(style="font-size:13px;color:#5C7A9A;margin-top:12px;") A structured summary of validated, ambiguous, unsupported, and blocked claims.
+
+  //- COMPARISON TABLE
+  section.section.section--alt
+    .center
+      .eyebrow Summary
+      h2.section-title Use case comparison.
+      .ev-table-wrap
+        table.use-cases-table
+          thead
+            tr
+              th Use Case
+              th Input
+              th Output
+          tbody
+            tr
+              td AI coding agent audit
+              td Agent report, commits, tests
+              td Claim table and implementation review
+            tr
+              td Simulation review
+              td Logs, metrics, manifests
+              td Evidence map and validation status
+            tr
+              td Research status
+              td Notes, reports, datasets
+              td Claim registry and uncertainty register
+            tr
+              td Due diligence
+              td Repo / docs / product summary
+              td Audit packet and risk notes
+            tr
+              td Regulated-adjacent workflow
+              td Artifacts, records, reports
+              td Provenance and review trail
+            tr
+              td Founder readiness
+              td Project materials
+              td Reviewer-ready evidence summary
+
+  //- CTA
+  section.cta-section
+    .center
+      h2.cta-section__headline Turn technical progress into evidence-backed status.
+      p.cta-section__body Neo ValidOps is built for teams that need to show what is real, what is incomplete, and what still needs review.
+      .cta-section__btns
+        a.btn.btn_cyan(href="demo.html") View Demo
+        a.btn.btn_outline(href="contact.html") Request Access

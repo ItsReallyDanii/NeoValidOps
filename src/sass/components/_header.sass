@@ -1,0 +1,115 @@
+// ── Header
+.header
+  position: fixed
+  top: 0
+  left: 0
+  right: 0
+  z-index: 1000
+  background: rgba($bg-deep, 0.85)
+  backdrop-filter: blur(16px)
+  -webkit-backdrop-filter: blur(16px)
+  border-bottom: 1px solid $border
+  transition: background 0.3s ease
+
+  &__center
+    display: flex
+    align-items: center
+    justify-content: space-between
+    height: 72px
+
+  &__logo
+    display: flex
+    align-items: center
+    gap: 10px
+    text-decoration: none
+    flex-shrink: 0
+    &-mark
+      width: 32px
+      height: 32px
+      background: $cyan
+      border-radius: 8px
+      display: flex
+      align-items: center
+      justify-content: center
+      font-weight: 900
+      font-size: 16px
+      color: $bg-deep
+    &-text
+      +fp
+      font-size: 18px
+      font-weight: 700
+      color: $text-primary
+      .product-name
+        color: $cyan
+
+  &__nav
+    display: flex
+    align-items: center
+    gap: 4px
+    +t
+      display: none
+
+  &__link
+    +fi
+    font-size: 14px
+    font-weight: 500
+    color: $text-secondary
+    padding: 8px 14px
+    border-radius: 6px
+    text-decoration: none
+    transition: all 0.2s ease
+    &:hover, &.active
+      color: $text-primary
+      background: rgba($text-primary, 0.06)
+
+  &__btns
+    display: flex
+    align-items: center
+    gap: 12px
+    +t
+      display: none
+
+  &__burger
+    display: none
+    flex-direction: column
+    gap: 5px
+    background: none
+    border: none
+    cursor: pointer
+    padding: 8px
+    +t
+      display: flex
+    span
+      display: block
+      width: 22px
+      height: 2px
+      background: $text-primary
+      border-radius: 2px
+      transition: all 0.3s ease
+
+  // mobile nav
+  &__mobile-nav
+    display: none
+    position: fixed
+    top: 72px
+    left: 0
+    right: 0
+    background: $bg-base
+    border-bottom: 1px solid $border
+    padding: 24px
+    z-index: 999
+    &.open
+      display: block
+    a
+      display: block
+      +fi
+      font-size: 16px
+      font-weight: 500
+      color: $text-secondary
+      padding: 14px 0
+      border-bottom: 1px solid $border
+      text-decoration: none
+      &:hover
+        color: $cyan
+      &:last-child
+        border-bottom: none

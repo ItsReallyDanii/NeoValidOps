@@ -1,0 +1,23 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+# (User requested to include 'build/' for static deployment)
+# build/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific
+ANTIGRAVITY_PROMPT.md
+instruction.html
+
+# System
+*.exe.stackdump
